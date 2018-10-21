@@ -1,1 +1,1 @@
-This project is from one of my online learning website. I keep developing this project and update useful functionality frequently day by day to this project. 
+This project is from one of my online learning websites. I keep developing this project and frequently update useful functionality day by day to this project. This project can cover how to use a Table row index and saving the object to the database. Especially this application has been used realm database.
